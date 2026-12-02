@@ -407839,7 +407839,7 @@ msgstr "생명의 꽃 화관"
 #. STRINGS.SKIN_NAMES.flowerhat_holly_wreath
 msgctxt "STRINGS.SKIN_NAMES.flowerhat_holly_wreath"
 msgid "Holly Wreath"
-msgstr "호랑가시나무 관"
+msgstr "가시나무 리스"
 
 #. STRINGS.SKIN_NAMES.flowerhat_ribbon_wreath
 msgctxt "STRINGS.SKIN_NAMES.flowerhat_ribbon_wreath"

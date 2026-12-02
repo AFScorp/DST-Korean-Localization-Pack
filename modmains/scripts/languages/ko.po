@@ -418894,7 +418894,7 @@ msgstr "호두나무 책꽂이"
 #. STRINGS.SKIN_NAMES.walrushat_advent
 msgctxt "STRINGS.SKIN_NAMES.walrushat_advent"
 msgid "Holly Berry Tammie"
-msgstr "사랑의 열매 태머섄터"
+msgstr "가시나무 태머섄터"
 
 #. STRINGS.SKIN_NAMES.walrushat_blue
 msgctxt "STRINGS.SKIN_NAMES.walrushat_blue"

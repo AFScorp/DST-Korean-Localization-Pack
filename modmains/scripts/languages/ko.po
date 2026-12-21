@@ -411027,7 +411027,7 @@ msgstr "타오르는 왕가의 지팡이"
 #. STRINGS.SKIN_NAMES.firestaff_dessert
 msgctxt "STRINGS.SKIN_NAMES.firestaff_dessert"
 msgid "Blazing Berry Cone"
-msgstr "화끈한 베리맛콘"
+msgstr "화끈화끈 베리맛콘"
 
 #. STRINGS.SKIN_NAMES.firestaff_flamelash
 msgctxt "STRINGS.SKIN_NAMES.firestaff_flamelash"
@@ -412722,7 +412722,7 @@ msgstr "얼음 여왕의 지팡이"
 #. STRINGS.SKIN_NAMES.icestaff_dessert
 msgctxt "STRINGS.SKIN_NAMES.icestaff_dessert"
 msgid "Icy Cream Cone"
-msgstr "꽁꽁 아이스콘"
+msgstr "얼음꽁꽁 아이스콘"
 
 #. STRINGS.SKIN_NAMES.icestaff_gungnir
 msgctxt "STRINGS.SKIN_NAMES.icestaff_gungnir"
@@ -421172,7 +421172,7 @@ msgstr "왕가의 창"
 #. STRINGS.SKIN_NAMES.spear_dessert
 msgctxt "STRINGS.SKIN_NAMES.spear_dessert"
 msgid "Swirl Cone"
-msgstr "스월 콘"
+msgstr "회오리콘"
 
 #. STRINGS.SKIN_NAMES.spear_forge_gungnir
 msgctxt "STRINGS.SKIN_NAMES.spear_forge_gungnir"

@@ -393081,7 +393081,7 @@ msgstr "이 코스튬 상자에는 웨버, 웬디, 웨스, 위그프리드, WX-7
 #. STRINGS.SKIN_DESCRIPTIONS.pack_dessert_bundle_1
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.pack_dessert_bundle_1"
 msgid "This chest contains the Confectioned Chest and the Sweet Stuff Chest."
-msgstr "이 상자에는 과자나라 상자와 달콤 가득 상자가 들어있습니다."
+msgstr "이 상자에는 과자나라 상자와 달콤가득함 상자가 들어있습니다."
 
 #. STRINGS.SKIN_DESCRIPTIONS.pack_dessert_items_1
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.pack_dessert_items_1"

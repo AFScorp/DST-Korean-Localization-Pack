@@ -389640,7 +389640,7 @@ msgstr "마음을 달래주는 따스한 빛을 냅니다."
 #. STRINGS.SKIN_DESCRIPTIONS.lantern_dessert
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.lantern_dessert"
 msgid "A gummy guardian against the gloom."
-msgstr ""
+msgstr "어둠을 저리 몰아내는 젤리 파수꾼."
 
 #. STRINGS.SKIN_DESCRIPTIONS.lantern_flower
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.lantern_flower"
@@ -389911,7 +389911,7 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.legs_pj_polkadot_blue_agean"
 msgid ""
 "No dotted pajama coral were harmed in the making of these 'dotted blue' "
 "colored naptime pants."
-msgstr ""
+msgstr "이 '반점 파랑' 색상 잠옷 바지를 만드는 데에 그 어떤 줄무늬잠옷갑오징어도 해를 입지 않았습니다."
 
 #. STRINGS.SKIN_DESCRIPTIONS.legs_pj_purple_mauve
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.legs_pj_purple_mauve"

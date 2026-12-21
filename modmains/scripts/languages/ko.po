@@ -381078,7 +381078,7 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.bedroll_furry_quilt_red_polkadot"
 msgid ""
 "Nothing says \"bedtime\" quite like a bunch of little fabric squares sewn "
 "into one bigger, 'dotted red' fabric square."
-msgstr "작은 사각보를 꿰매어 만든 '반점 빨강' 사각보만큼 \"잠자리\"를 상징하는 것도 없습니다."
+msgstr "작은 사각보를 꿰매어 만든 '점박이 빨강' 사각보만큼 \"잠자리\"를 상징하는 것도 없습니다."
 
 #. STRINGS.SKIN_DESCRIPTIONS.bedroll_furry_quilt_red_redbird
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.bedroll_furry_quilt_red_redbird"
@@ -382065,14 +382065,14 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.body_pj_polkadot"
 msgid ""
 "Don't worry if this 'dotted red' colored pajama top is too big on you. That "
 "just makes it cuter."
-msgstr "만약 이 '반점 빨강' 색상의 파자마 상의가 너무 크더라도 걱정 마세요. 그게 더 귀여워 보이니까요."
+msgstr "만약 이 '점박이 빨강' 색상의 파자마 상의가 너무 크더라도 걱정 마세요. 그게 더 귀여워 보이니까요."
 
 #. STRINGS.SKIN_DESCRIPTIONS.body_pj_polkadot_blue_agean
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.body_pj_polkadot_blue_agean"
 msgid ""
 "Don't worry if this 'dotted blue' colored pajama top is too big on you. That"
 " just makes it cuter."
-msgstr "만약 이 '반점 파랑' 색상의 파자마 상의가 너무 크더라도 걱정 마세요. 그게 더 귀여워 보이니까요."
+msgstr "만약 이 '점박이 파랑' 색상의 파자마 상의가 너무 크더라도 걱정 마세요. 그게 더 귀여워 보이니까요."
 
 #. STRINGS.SKIN_DESCRIPTIONS.body_pj_purple_mauve
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.body_pj_purple_mauve"
@@ -389904,14 +389904,14 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.legs_pj_polkadot"
 msgid ""
 "No dotted pajama coral were harmed in the making of these 'dotted red' "
 "colored naptime pants."
-msgstr "이 '반점 빨강' 색상 잠옷 바지를 만드는 데에 그 어떤 줄무늬잠옷갑오징어도 해를 입지 않았습니다."
+msgstr "이 '점박이 빨강' 색상 잠옷 바지를 만드는 데에 그 어떤 줄무늬잠옷갑오징어도 해를 입지 않았습니다."
 
 #. STRINGS.SKIN_DESCRIPTIONS.legs_pj_polkadot_blue_agean
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.legs_pj_polkadot_blue_agean"
 msgid ""
 "No dotted pajama coral were harmed in the making of these 'dotted blue' "
 "colored naptime pants."
-msgstr "이 '반점 파랑' 색상 잠옷 바지를 만드는 데에 그 어떤 줄무늬잠옷갑오징어도 해를 입지 않았습니다."
+msgstr "이 '점박이 파랑' 색상 잠옷 바지를 만드는 데에 그 어떤 줄무늬잠옷갑오징어도 해를 입지 않았습니다."
 
 #. STRINGS.SKIN_DESCRIPTIONS.legs_pj_purple_mauve
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.legs_pj_purple_mauve"

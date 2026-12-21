@@ -406952,7 +406952,7 @@ msgstr "웨버의 먹부림 복장"
 #. STRINGS.SKIN_NAMES.body_webber_dessert
 msgctxt "STRINGS.SKIN_NAMES.body_webber_dessert"
 msgid "Candy Wrapper Romper"
-msgstr "사탕으로 감싸진 롬퍼"
+msgstr "사탕 포장지 롬퍼"
 
 #. STRINGS.SKIN_NAMES.body_webber_formal
 msgctxt "STRINGS.SKIN_NAMES.body_webber_formal"

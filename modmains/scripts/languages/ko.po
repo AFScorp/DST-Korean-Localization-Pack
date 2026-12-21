@@ -380247,7 +380247,7 @@ msgstr "전설에 따르면 이 꽃에는 어린 소녀의 영혼이 씌어 있�
 #. STRINGS.SKIN_DESCRIPTIONS.abigail_dessert
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.abigail_dessert"
 msgid "It's bittersweet having Abigail so close, yet so far."
-msgstr "이렇게 가까우면서도 멀리에 아비게일이 있으니, 이 얼마나 달콤씁쓸한 일인가요."
+msgstr "이렇게 가까우면서도 멀리에 아비게일이 있으니, 얼마나 달콤씁쓸한 일인가요."
 
 #. STRINGS.SKIN_DESCRIPTIONS.abigail_flower_ancient
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.abigail_flower_ancient"

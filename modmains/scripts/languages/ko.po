@@ -384503,7 +384503,7 @@ msgstr "모든 주방엔 설거지 보조가 필요한 법이죠."
 #. STRINGS.SKIN_DESCRIPTIONS.body_wx78_dessert
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.body_wx78_dessert"
 msgid "Baked with the spiciest ginger."
-msgstr ""
+msgstr "가장 매콤한 생강을 넣고 구웠습니다."
 
 #. STRINGS.SKIN_DESCRIPTIONS.body_wx78_formal
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.body_wx78_formal"
@@ -386942,7 +386942,7 @@ msgstr "초자연적인 신발."
 #. STRINGS.SKIN_DESCRIPTIONS.feet_wendy_dessert
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.feet_wendy_dessert"
 msgid "Berry pretty shoes."
-msgstr ""
+msgstr "예쁨 한 떨기 얹은 신발."
 
 #. STRINGS.SKIN_DESCRIPTIONS.feet_wendy_gladiator
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.feet_wendy_gladiator"

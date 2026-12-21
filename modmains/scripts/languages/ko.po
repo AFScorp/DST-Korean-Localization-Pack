@@ -406702,7 +406702,7 @@ msgstr "외눈사슴 코스튬 상의"
 #. STRINGS.SKIN_NAMES.body_wathgrithr_dessert
 msgctxt "STRINGS.SKIN_NAMES.body_wathgrithr_dessert"
 msgid "Croissant Armor"
-msgstr "크로와상 갑옷"
+msgstr "크루아상 갑옷"
 
 #. STRINGS.SKIN_NAMES.body_wathgrithr_formal
 msgctxt "STRINGS.SKIN_NAMES.body_wathgrithr_formal"
@@ -410182,7 +410182,7 @@ msgstr "툴레사이트 샌달"
 #. STRINGS.SKIN_NAMES.feet_wathgrithr_dessert
 msgctxt "STRINGS.SKIN_NAMES.feet_wathgrithr_dessert"
 msgid "Croissant Sabatons"
-msgstr "크로와상 사바톤"
+msgstr "크루아상 사바톤"
 
 #. STRINGS.SKIN_NAMES.feet_wathgrithr_gladiator
 msgctxt "STRINGS.SKIN_NAMES.feet_wathgrithr_gladiator"
